@@ -3,6 +3,7 @@
 * [随机森林](RandomForest)
 * [支持向量机](SupportVectorMachine)
 * [神经网络](NeuralNetwork)
+* [K-NN](K-NearestNeighbor)
 * [K-Means](K-Means)
 * [文本挖掘](TextMining)
 * [情感分析](SentimentAnalytics)
