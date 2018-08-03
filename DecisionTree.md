@@ -79,7 +79,12 @@
 - CART算法里的剪枝是后剪枝 **(区分一下CART的后剪枝法和C4.5的后剪枝法）**
 
 ### package in R and Python
-- 用rpart包（CART算法），rpart.control来训练树，rpart.plot来画树
+1. **用rpart包**（CART算法），rpart.control来训练树，rpart.plot来画树
+- 
+
+
+
+
 - sklearn包
 
 ### 互联网应用
