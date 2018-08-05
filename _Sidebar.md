@@ -1,3 +1,4 @@
+* [逻辑回归](LogisticRegression)
 * [朴素贝叶斯](NaiveBayes)
 * [决策树](DecisionTree)
 * [随机森林](RandomForest)
