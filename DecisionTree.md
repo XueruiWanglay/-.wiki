@@ -52,7 +52,7 @@
 
 **CART算法** （CART是Classification And Regression Trees的缩写）
 - 使用GINI系数来当作衡量标准 （韩家炜书第221页）
-- “CART构造二叉树，其中每个内部节点恰好有两个传出边。 由于数据集具有多个具有不同类和值的属性（人口统计），因此它不是一个好的选择” 来自Chris组项目
+- **“CART构造二叉树，其中每个内部节点恰好有两个传出边。 由于数据集具有多个具有不同类和值的属性（人口统计），因此它不是一个好的选择” 来自Chris组项目**
 - 公式为：GINI(p) = Σp*(1-p) = 1- Σp^2 (有下标k的） 
 - 越纯的，概率越接近于1，所以GINI系数也越小，即越小越好
 [细讲CART算法](https://www.youtube.com/watch?v=26k9tRam4CI)
@@ -82,8 +82,8 @@
 ### package in R and Python
 1. **用rpart包**（CART算法），rpart.control来训练树，rpart.plot来画树
 - 
-
-
+2. **？？包** （C4.5算法）
+- 
 
 
 - sklearn包
